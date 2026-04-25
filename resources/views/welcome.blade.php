@@ -329,6 +329,97 @@
         </div>
     </section>
 
+    {{-- ══════════════════════════════════════════ --}}
+{{-- SECTION 6 · USE CASE                       --}}
+{{-- ══════════════════════════════════════════ --}}
+<section class="py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+
+        {{-- Heading --}}
+        <div class="text-center mb-16 fade-up">
+            <p class="text-xs font-semibold uppercase tracking-widest mb-3" style="color:#F5A623;">
+                Dibuat untukmu
+            </p>
+            <h2 class="font-display text-4xl font-bold text-gray-900 mb-4" style="letter-spacing:-.02em;">
+                Siapa yang akan suka Chirper?
+            </h2>
+            <p class="text-gray-500 text-base max-w-xl mx-auto leading-relaxed">
+                Baik kamu seorang kreator, pemikir, atau sekadar ingin berbagi ide kecil setiap hari — Chirper dibuat untuk itu.
+            </p>
+        </div>
+
+        {{-- Cards --}}
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+            {{-- Developer --}}
+            <div class="group rounded-2xl p-8 border border-gray-100 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl fade-up">
+                <div class="w-14 h-14 flex items-center justify-center rounded-xl text-2xl mb-6"
+                     style="background:rgba(99,102,241,.1);">
+                    👨‍💻
+                </div>
+
+                <h3 class="font-semibold text-gray-900 text-lg mb-2">
+                    Developer
+                </h3>
+
+                <p class="text-sm text-gray-500 leading-relaxed mb-4">
+                    Bagikan insight coding, pelajaran bug aneh, atau opini tentang teknologi tanpa harus menulis artikel panjang.
+                </p>
+
+                <span class="text-xs font-medium text-indigo-500">
+                    #buildinpublic #devlog
+                </span>
+            </div>
+
+            {{-- Writer --}}
+            <div class="group rounded-2xl p-8 border border-gray-100 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl fade-up"
+                 style="transition-delay:.1s">
+
+                <div class="w-14 h-14 flex items-center justify-center rounded-xl text-2xl mb-6"
+                     style="background:rgba(245,166,35,.1);">
+                    ✍️
+                </div>
+
+                <h3 class="font-semibold text-gray-900 text-lg mb-2">
+                    Writer
+                </h3>
+
+                <p class="text-sm text-gray-500 leading-relaxed mb-4">
+                    Latih ide setiap hari. Ubah pikiran mentah jadi tulisan tajam dalam format singkat dan konsisten.
+                </p>
+
+                <span class="text-xs font-medium" style="color:#F5A623;">
+                    #dailywriting #microblog
+                </span>
+            </div>
+
+            {{-- Thinker --}}
+            <div class="group rounded-2xl p-8 border border-gray-100 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl fade-up"
+                 style="transition-delay:.2s">
+
+                <div class="w-14 h-14 flex items-center justify-center rounded-xl text-2xl mb-6"
+                     style="background:rgba(16,185,129,.1);">
+                    🧠
+                </div>
+
+                <h3 class="font-semibold text-gray-900 text-lg mb-2">
+                    Thinker
+                </h3>
+
+                <p class="text-sm text-gray-500 leading-relaxed mb-4">
+                    Simpan dan bagikan refleksi harian, opini, atau ide kecil yang biasanya hilang begitu saja.
+                </p>
+
+                <span class="text-xs font-medium text-emerald-500">
+                    #thoughts #journaling
+                </span>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
     @push('scripts')
     <script>
         const obs = new IntersectionObserver(
