@@ -284,53 +284,8 @@
         </div>
     </section>
 
-    {{-- ══════════════════════════════════════════ --}}
-    {{-- SECTION 5 · CTA                           --}}
-    {{-- ══════════════════════════════════════════ --}}
-    <section class="relative py-24 overflow-hidden" style="background:linear-gradient(135deg,#111827 0%,#1e293b 50%,#111827 100%);">
-        <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
-            <div class="w-96 h-96 rounded-full" style="background:radial-gradient(circle,rgba(245,166,35,.1) 0%,transparent 70%)"></div>
-        </div>
-
-        <div class="relative max-w-2xl mx-auto px-6 text-center fade-up">
-            <p class="text-xs font-semibold uppercase tracking-widest mb-4" style="color:#F5A623;">Siap untuk mulai?</p>
-            <h2 class="font-display text-4xl lg:text-5xl font-bold text-white mb-5 leading-tight" style="letter-spacing:-.02em;">
-                Chirp pertamamu<br>menunggu untuk terbang.
-            </h2>
-            <p class="text-gray-400 text-base leading-relaxed mb-10 max-w-md mx-auto">
-                Bergabunglah dengan ribuan pikiran penasaran yang sudah berbagi ide di Chirper. Gratis selamanya, tanpa syarat apapun.
-            </p>
-
-            <div class="flex flex-col sm:flex-row gap-3 max-w-sm mx-auto mb-3">
-                <input type="email" placeholder="Masukkan emailmu…" class="flex-1 px-5 py-3.5 rounded-xl text-sm outline-none text-gray-100 placeholder-gray-600" style="background:rgba(255,255,255,.07); border:1px solid rgba(255,255,255,.1); font-family:'DM Sans',sans-serif;">
-                <a href="#" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl font-semibold text-sm whitespace-nowrap transition-all duration-200 hover:-translate-y-0.5" style="background:#F5A623; color:#0D1117;">
-                    Mulai gratis
-                    <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-                </a>
-            </div>
-            <p class="text-xs text-gray-600">Tidak ada spam. Berhenti berlangganan kapan saja.</p>
-
-            <div class="flex items-center justify-center gap-10 mt-14 flex-wrap">
-                <div class="text-center">
-                    <p class="font-display text-2xl font-bold text-white">Gratis</p>
-                    <p class="text-xs text-gray-600 uppercase tracking-widest mt-0.5">Selamanya</p>
-                </div>
-                <div class="w-px h-10 bg-white/5"></div>
-                <div class="text-center">
-                    <p class="font-display text-2xl font-bold text-white">Open</p>
-                    <p class="text-xs text-gray-600 uppercase tracking-widest mt-0.5">Source</p>
-                </div>
-                <div class="w-px h-10 bg-white/5"></div>
-                <div class="text-center">
-                    <p class="font-display text-2xl font-bold text-white">Privat</p>
-                    <p class="text-xs text-gray-600 uppercase tracking-widest mt-0.5">By design</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    {{-- ══════════════════════════════════════════ --}}
-{{-- SECTION 6 · USE CASE                       --}}
+     {{-- ══════════════════════════════════════════ --}}
+{{-- SECTION 5 · USE CASE                       --}}
 {{-- ══════════════════════════════════════════ --}}
 <section class="py-24 bg-white">
     <div class="max-w-7xl mx-auto px-6">
@@ -419,6 +374,52 @@
 
     </div>
 </section>
+
+    {{-- ══════════════════════════════════════════ --}}
+    {{-- SECTION 6 · CTA                           --}}
+    {{-- ══════════════════════════════════════════ --}}
+    <section class="relative py-24 overflow-hidden" style="background:linear-gradient(135deg,#111827 0%,#1e293b 50%,#111827 100%);">
+        <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+            <div class="w-96 h-96 rounded-full" style="background:radial-gradient(circle,rgba(245,166,35,.1) 0%,transparent 70%)"></div>
+        </div>
+
+        <div class="relative max-w-2xl mx-auto px-6 text-center fade-up">
+            <p class="text-xs font-semibold uppercase tracking-widest mb-4" style="color:#F5A623;">Siap untuk mulai?</p>
+            <h2 class="font-display text-4xl lg:text-5xl font-bold text-white mb-5 leading-tight" style="letter-spacing:-.02em;">
+                Chirp pertamamu<br>menunggu untuk terbang.
+            </h2>
+            <p class="text-gray-400 text-base leading-relaxed mb-10 max-w-md mx-auto">
+                Bergabunglah dengan ribuan pikiran penasaran yang sudah berbagi ide di Chirper. Gratis selamanya, tanpa syarat apapun.
+            </p>
+
+            <div class="flex flex-col sm:flex-row gap-3 max-w-sm mx-auto mb-3">
+                <input type="email" placeholder="Masukkan emailmu…" class="flex-1 px-5 py-3.5 rounded-xl text-sm outline-none text-gray-100 placeholder-gray-600" style="background:rgba(255,255,255,.07); border:1px solid rgba(255,255,255,.1); font-family:'DM Sans',sans-serif;">
+                <a href="#" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl font-semibold text-sm whitespace-nowrap transition-all duration-200 hover:-translate-y-0.5" style="background:#F5A623; color:#0D1117;">
+                    Mulai gratis
+                    <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+            </div>
+            <p class="text-xs text-gray-600">Tidak ada spam. Berhenti berlangganan kapan saja.</p>
+
+            <div class="flex items-center justify-center gap-10 mt-14 flex-wrap">
+                <div class="text-center">
+                    <p class="font-display text-2xl font-bold text-white">Gratis</p>
+                    <p class="text-xs text-gray-600 uppercase tracking-widest mt-0.5">Selamanya</p>
+                </div>
+                <div class="w-px h-10 bg-white/5"></div>
+                <div class="text-center">
+                    <p class="font-display text-2xl font-bold text-white">Open</p>
+                    <p class="text-xs text-gray-600 uppercase tracking-widest mt-0.5">Source</p>
+                </div>
+                <div class="w-px h-10 bg-white/5"></div>
+                <div class="text-center">
+                    <p class="font-display text-2xl font-bold text-white">Privat</p>
+                    <p class="text-xs text-gray-600 uppercase tracking-widest mt-0.5">By design</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
 
     @push('scripts')
     <script>
