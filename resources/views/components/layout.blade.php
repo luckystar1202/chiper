@@ -27,7 +27,7 @@
 
     <footer class="footer footer-center p-5 bg-base-300 text-base-content text-xs">
         <div>
-            <p>© 2026 Chirper - Built with Laravel and ❤️ by Dio Tri Firnanda (240170052)</p>
+            <p>© 2026 Chirper - Build with Laravel and ❤️ by Dio Tri Firnanda (240170052)</p>
         </div>
     </footer>
 </body>
