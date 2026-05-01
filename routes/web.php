@@ -1,7 +1,9 @@
 <?php
 
-use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\ChirpController;
 
-Route::get('/', function () {
-    return view('welcome');
-});
+// Ini akan otomatis mendaftarkan semua method (index, store, dll) sekaligus
+Route::resource('chirps', ChirpController::class);
+
+// Dan untuk halaman depan (welcome), arahkan ke index
+Route::get('/', [ChirpController::class, 'index']);

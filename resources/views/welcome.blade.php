@@ -21,6 +21,24 @@
     {{-- SECTION 1 · HERO                          --}}
     {{-- ══════════════════════════════════════════ --}}
     <section class="relative min-h-screen flex items-center overflow-hidden" style="background: linear-gradient(135deg,#0D1117 0%,#161e2e 60%,#0D1117 100%);">
+        
+                <div class="max-w-7xl mx-auto px-6 lg:px-8 pb-24">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                @foreach ($chirps as $chirp)
+                    <div class="bg-white/5 border border-white/10 p-6 rounded-2xl backdrop-blur-sm">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <span class="text-yellow-400 font-semibold">{{ $chirp['author'] }}</span>
+                                <p class="text-gray-300 mt-2">{{ $chirp['message'] }}</p>
+                            </div>
+                        </div>
+                        <div class="text-xs text-gray-500 mt-4 italic">
+                            {{ $chirp['time'] }}
+                        </div>
+                    </div>
+                @endforeach
+            </div>
+        </div>
 
         <div class="absolute top-0 right-0 w-96 h-96 rounded-full pointer-events-none" style="background:radial-gradient(circle,rgba(245,166,35,.12) 0%,transparent 70%); transform:translate(30%,-30%)"></div>
         <div class="absolute bottom-0 left-0 w-80 h-80 rounded-full pointer-events-none" style="background:radial-gradient(circle,rgba(99,102,241,.08) 0%,transparent 70%); transform:translate(-30%,30%)"></div>
